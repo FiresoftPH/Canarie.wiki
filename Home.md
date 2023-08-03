@@ -1,3 +1,7 @@
-Welcome to the Canarie Tutor wiki!
+Welcome to the Canarie Tutor Development API wiki!
 
-NOTE: To use our API and obtain API keys, you must be affiliated with CMKL University.
+Requirements:
+- Your CMKL Gmail (For Oauth2 authentication on the website for the first time)
+- Your Username, Email and API key (To use the actual API)
+
+Regular Usage:
